@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1c20"/><stop offset="100%" stop-color="#0b0b0d"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e8a33d" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e8a33d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg3)"/>
+  <rect width="400" height="250" fill="url(#glow3)"/>
+
+  <!-- ascending isometric steps -->
+  <g transform="translate(60,190)">
+    <g transform="translate(0,0)">
+      <polygon points="0,0 40,-22 80,0 40,22" fill="#222226"/>
+      <polygon points="0,0 40,22 40,42 0,20" fill="#1a1a1d"/>
+      <polygon points="80,0 40,22 40,42 80,20" fill="#26262a"/>
+    </g>
+    <g transform="translate(45,-26)">
+      <polygon points="0,0 40,-22 80,0 40,22" fill="#26262a"/>
+      <polygon points="0,0 40,22 40,68 0,46" fill="#1a1a1d"/>
+      <polygon points="80,0 40,22 40,68 80,46" fill="#222226"/>
+    </g>
+    <g transform="translate(90,-52)">
+      <polygon points="0,0 40,-22 80,0 40,22" fill="#f3b658"/>
+      <polygon points="0,0 40,22 40,94 0,72" fill="#c98526"/>
+      <polygon points="80,0 40,22 40,94 80,72" fill="#e8a33d"/>
+    </g>
+  </g>
+
+  <!-- flag at the top -->
+  <g transform="translate(212,52)">
+    <line x1="0" y1="0" x2="0" y2="60" stroke="#8d8d93" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 2 L34 12 L0 26 Z" fill="#e8a33d"/>
+  </g>
+
+  <!-- chat bubble (workshop chatbot) -->
+  <g transform="translate(290,60)">
+    <rect x="0" y="0" width="76" height="52" rx="14" fill="#151518" stroke="#e8a33d" stroke-width="2"/>
+    <path d="M14 52 L14 66 L30 52 Z" fill="#151518" stroke="#e8a33d" stroke-width="2"/>
+    <circle cx="20" cy="26" r="4" fill="#e8a33d"/>
+    <circle cx="38" cy="26" r="4" fill="#8d8d93"/>
+    <circle cx="56" cy="26" r="4" fill="#8d8d93"/>
+  </g>
+
+  <g fill="#e8a33d"><circle cx="45" cy="45" r="2"/><circle cx="360" cy="180" r="2"/></g>
+</svg>

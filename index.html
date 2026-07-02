@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowrishankar M — Full Stack Developer | AI &amp; Data Science</title>
+<meta name="description" content="Gowrishankar M — Full Stack Developer and B.Tech AI &amp; Data Science student building secure, full-stack web applications with React, FastAPI, and modern cloud deployment. View projects, skills, and get in touch.">
+<meta name="keywords" content="Gowrishankar M, Full Stack Developer, React Developer, FastAPI, AI and Data Science, Web Developer Salem India, Portfolio">
+<meta name="author" content="Gowrishankar M">
+<meta name="robots" content="index, follow">
+<!-- EDIT: replace your-live-portfolio-url.vercel.app everywhere below with your real deployed domain once you host this (Vercel/Netlify/GitHub Pages) -->
+<link rel="canonical" href="https://your-live-portfolio-url.vercel.app/">
+<meta name="theme-color" content="#0b0b0d">
+<script>
+  (function(){
+    try{
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      if(theme === 'light'){ document.documentElement.setAttribute('data-theme','light'); }
+    }catch(e){}
+  })();
+</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gowrishankar M — Full Stack Developer">
+<meta property="og:description" content="Full Stack Developer and B.Tech AI &amp; Data Science student building secure, full-stack web applications with React, FastAPI, and modern cloud deployment.">
+<meta property="og:image" content="https://your-live-portfolio-url.vercel.app/assets/profile.jpg">
+<meta property="og:url" content="https://your-live-portfolio-url.vercel.app/">
+<meta property="og:site_name" content="Gowrishankar M — Portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gowrishankar M — Full Stack Developer">
+<meta name="twitter:description" content="Full Stack Developer and B.Tech AI &amp; Data Science student building secure, full-stack web applications with React, FastAPI, and modern cloud deployment.">
+<meta name="twitter:image" content="https://your-live-portfolio-url.vercel.app/assets/profile.jpg">
+
+<!-- Structured data for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Gowrishankar M",
+  "jobTitle": "Full Stack Developer",
+  "description": "Full Stack Developer and B.Tech AI & Data Science student.",
+  "url": "https://your-live-portfolio-url.vercel.app/",
+  "email": "mailto:gowrishankarm448@gmail.com",
+  "image": "https://your-live-portfolio-url.vercel.app/assets/profile.jpg",
+  "sameAs": [
+    "https://github.com/Gowrishankar-Design",
+    "https://www.linkedin.com/in/gowri-shankar-m-34b992324/"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Salem",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Dhanalakshmi Srinivasan University"
+  }
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="#home" class="skip-link">Skip to main content</a>
+
+<!-- Loading screen -->
+<div id="loader">
+  <div class="loader-mark">
+    <span>WELCOME</span>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<div id="scrollProgress"></div>
+<div id="cursorGlow"></div>
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">Gowrishankar<span> M</span></a>
+
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Portfolio</a>
+      <a href="#timeline">Journey</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <!-- EDIT: replace # with your real profile links -->
+       
+      <a class="icon-link" href="https://github.com/Gowrishankar-Design" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.84 3.14 8.94 7.5 10.39.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.42 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.03 1.13a10.4 10.4 0 0 1 5.52 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.21-2.57 5.14-5.02 5.41.39.34.74 1.02.74 2.06 0 1.49-.01 2.68-.01 3.05 0 .29.2.64.76.53 4.36-1.46 7.49-5.56 7.49-10.39C23.02 5.24 18.27.5 12 .5Z"/></svg>
+      </a>
+      <a class="icon-link" href="https://www.linkedin.com/in/gowri-shankar-m-34b992324/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+      </a>
+       <a class="contact-link" href="mailto:gowrishankarm448@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+        </a>
+        <a class="contact-link" href="assets/resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Resume
+        </a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Portfolio</a>
+    <a href="#timeline">Journey</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+<main>
+<section class="hero" id="home">
+  <div class="hero-geo" aria-hidden="true">
+    <div class="geo geo-1"></div>
+    <div class="geo geo-2"></div>
+    <div class="geo geo-3"></div>
+    <div class="geo geo-4"></div>
+    <div class="geo geo-5"></div>
+  </div>
+  <div class="wrap hero-grid">
+
+    <div class="hero-copy">
+      <span class="eyebrow">Available for work</span>
+
+      <h1 class="hero-title">Full Stack<br><span class="accent">Developer</span></h1>
+
+      <!-- EDIT: your role / tagline -->
+      <p class="hero-role">B.Tech AI &amp; Data Science Student · Salem, India</p>
+
+      <!-- EDIT: short intro about yourself -->
+      <p class="hero-desc">
+        I build full-stack web applications with clean structure, responsive
+        layouts, and thoughtful interaction design — turning ideas into
+        digital experiences that are secure, fast, and pleasant to use.
+      </p>
+
+      <div class="tag-row">
+        <!-- EDIT: swap these for your own core stack -->
+        <span class="pill">React &amp; FastAPI</span>
+        <span class="pill">AI &amp; Data Science</span>
+        <span class="pill">Cloud Deployment</span>
+      </div>
+
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Work →</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <!-- ID BADGE / LANYARD -->
+    <div class="hero-badge-col">
+      <div class="lanyard">
+        <div class="clip"></div>
+        <div class="strap">ID CARD · ACCESS ALL AREAS</div>
+        <div class="badge" id="idBadge">
+          <div class="badge-photo">
+            <img src="assets/profile.jpg" alt="Portrait of Gowrishankar M">
+          </div>
+          <div class="badge-info">
+            <!-- EDIT: your name -->
+            <div class="badge-name">Gowrishankar M</div>
+            <div class="badge-role">Full Stack Developer</div>
+            <div class="badge-divider"></div>
+            <div class="badge-meta">
+              <span>ID · 0001</span>
+              <span class="status">● Active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue">
+    <span>Scroll</span>
+    <span class="line"></span>
+  </a>
+</section>
+
+<!-- =========================================================
+     ABOUT
+     ========================================================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow"> · About</span>
+        <h2>Who I am</h2>
+      </div>
+      <span class="section-num" aria-hidden="true">01</span>
+      <span class="section-tag">Get to know me</span>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <!-- EDIT: write your own about-me copy (2-3 short paragraphs) -->
+        <p>
+          I'm <strong>Gowrishankar M</strong>, a full-stack developer who enjoys turning
+          rough ideas into polished, functional interfaces. I care about the small
+          details — spacing, motion, and clarity — because they're what make a
+          product feel trustworthy and easy to use.
+        </p>
+        <p>
+          My recent work spans <strong>security-focused dashboards</strong>,
+          <strong>full-stack tools</strong>, and <strong>interactive web apps</strong>,
+          built with React, FastAPI, and modern deployment pipelines. I'm always
+          learning something new and enjoy collaborating on projects that solve
+          a real problem.
+        </p>
+        <p>
+          When I'm not coding, I'm exploring design systems, sustainability tech,
+          and ideas at the edge of AI and web development.
+        </p>
+      </div>
+
+      <div class="stat-grid reveal">
+        <!-- EDIT: update these numbers to reflect your own experience -->
+        <div class="stat-card tilt">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-card tilt">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Years Learning &amp; Building</div>
+        </div>
+        <div class="stat-card tilt">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Technologies Used</div>
+        </div>
+        <div class="stat-card tilt">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Self-Driven Projects</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SKILLS
+     ========================================================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow"> · Skills</span>
+        <h2>What I work with</h2>
+      </div>
+      <span class="section-num" aria-hidden="true">02</span>
+      <span class="section-tag">Tools &amp; technologies</span>
+    </div>
+
+    <!-- EDIT: adjust categories / tags to match your real stack -->
+    <div class="skills-grid stagger">
+      <div class="skill-card reveal tilt">
+        <h3><span class="idx">01</span> Frontend</h3>
+        <div class="skill-tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          <span>React.js</span><span>TypeScript</span><span>Tailwind CSS</span>
+        </div>
+      </div>
+      <div class="skill-card reveal tilt">
+        <h3><span class="idx">02</span> Backend</h3>
+        <div class="skill-tags">
+          <span>FastAPI</span><span>Node.js</span><span>REST APIs</span>
+          <span>JWT Auth</span><span>Supabase</span>
+        </div>
+      </div>
+      <div class="skill-card reveal tilt">
+        <h3><span class="idx">03</span> Tools &amp; Platforms</h3>
+        <div class="skill-tags">
+          <span>Git</span><span>GitHub</span><span>Vercel</span>
+          <span>Render</span><span>VS Code</span><span>Figma</span>
+        </div>
+      </div>
+      <div class="skill-card reveal tilt">
+        <h3><span class="idx">04</span> AI, Data &amp; Media</h3>
+        <div class="skill-tags">
+          <span>AI Modeling</span><span>Data Analysis</span><span>Blender</span>
+          <span>DaVinci Resolve</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     PROJECTS / PORTFOLIO
+     ========================================================= -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow"> · Portfolio</span>
+        <h2>Selected work</h2>
+      </div>
+      <span class="section-num" aria-hidden="true">03</span>
+      <span class="section-tag">Live &amp; open source</span>
+    </div>
+
+    <!-- EDIT: duplicate a .project-card block for each project you have -->
+    <div class="project-grid stagger">
+
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">01</span>
+          <!-- EDIT: replace with a real screenshot if you'd rather use one -->
+          <img src="assets/projects/sql-shield.svg" alt="SQL Shield project illustration">
+        </div>
+        <div class="project-body">
+          <h3>SQL Shield</h3>
+          <p>A data-leak detection system with AES-256 encryption, JWT authentication, and double-layer SQL injection prevention, backed by a live React dashboard.</p>
+          <div class="project-tags">
+            <span>React</span><span>FastAPI</span><span>Security</span>
+          </div>
+          <div class="project-links">
+            <!-- EDIT: add a real GitHub/demo link here if this repo is public — a private-repo label reads more intentionally than a blank space -->
+            <span class="project-link-note">Private repository</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">02</span>
+          <img src="assets/projects/data-redundancy.svg" alt="Data Redundancy Removal System illustration">
+        </div>
+        <div class="project-body">
+          <h3>Data Redundancy Removal System</h3>
+          <p>A full-stack FastAPI + React app that identifies duplicate data using SHA-256 fingerprinting and fuzzy matching, with Supabase for persistent storage.</p>
+          <div class="project-tags">
+            <span>FastAPI</span><span>React</span><span>Supabase</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Gowrishankar-Design/CodeAlpha_Data-Redundancy-Removal-System" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">03</span>
+          <img src="assets/projects/career-mapping.svg" alt="Career Mapping Workshop landing page illustration">
+        </div>
+        <div class="project-body">
+          <h3>Career Mapping Workshop Landing Page</h3>
+          <p>A professional landing page for a career-mapping workshop, complete with an AI-powered chatbot built on the Claude API.</p>
+          <div class="project-tags">
+            <span>React</span><span>Claude API</span><span>GitHub Pages</span>
+          </div>
+          <div class="project-links">
+            <a href="https://hype-strategies.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+            <a href="https://github.com/Gowrishankar-Design/Hype-Strategies" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">04</span>
+          <img src="assets/projects/Cloudbuspass.svg" alt="Cloud Bus Pass illustration">
+        </div>
+        <div class="project-body">
+          <h3>Cloud Bus Pass</h3>
+          <!-- EDIT: this description was auto-corrected — the previous copy described a translation tool (a leftover from a different project) and didn't match this card's title or image. Please confirm/replace with the real feature list. -->
+          <p>A cloud-based bus pass management system that replaces manual paperwork — commuters can register, renew, and verify passes online through a streamlined digital workflow.</p>
+          <div class="project-tags">
+            <span>Full-Stack</span><span>Cloud Database</span><span>Booking System</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Gowrishankar-Design/Cloud-Buspass-System" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">05</span>
+          <img src="assets/projects/style-me-parlour.svg" alt="Style Me Parlour project preview">
+        </div>
+        <div class="project-body">
+          <h3>Style Me Parlour</h3>
+          <!-- EDIT: adjust this description to match what you actually built -->
+          <p>A salon &amp; parlour booking website — clients can browse services and stylists, check pricing, and book appointments through a clean, elegant interface designed around the brand's identity.</p>
+          <div class="project-tags">
+            <span>React</span><span>Tailwind CSS</span><span>Booking UI</span>
+          </div>
+          <div class="project-links">
+            <!-- EDIT: add your live demo + GitHub repo links -->
+            <a href="https://style-me-website.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+            <a href="https://github.com/Gowrishankar-Design/style-me-website" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-thumb">
+          <span class="project-num">06</span>
+          <img src="assets/projects/AIchatbot.svg" alt="AI Chatbot preview">
+        </div>
+        <div class="project-body">
+          <h3>AI Chatbot</h3>
+          <!-- EDIT: adjust this description to match what you actually built -->
+          <p>An AI-powered chatbot designed to assist users with common queries and provide personalized responses based on their input.</p>
+          <div class="project-tags">
+            <span>React</span><span>Node.js</span><span>AI Integration</span>
+          </div>
+          <div class="project-links">
+            <!-- EDIT: add your live demo + GitHub repo links -->
+            <a href="https://ai-chatbot-gs.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a>
+            <a href="https://github.com/Gowrishankar-Design/AI-Chatbot" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     TIMELINE (Experience & Education)
+     ========================================================= -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow"> · Journey</span>
+        <h2>Experience &amp; education</h2>
+      </div>
+      <span class="section-num" aria-hidden="true">04</span>
+      <span class="section-tag">How I got here</span>
+    </div>
+
+    <!-- EDIT: replace with your real experience / education entries -->
+     
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-date">2012 · 2024</div>
+        <h3>Central Board Education</h3>
+        <div class="org">Mahendra International School - CBSE</div>
+        <p>Central Board of Secondary Education (CBSE) with a focus on science and mathematics.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2024 · Present</div>
+        <h3>B.Tech, Artificial Intelligence and Data Science</h3>
+        <div class="org">Dhanalakshmi Srinivasan University</div>
+        <p>Coursework and academic projects spanning web development, IoT, and smart infrastructure concepts.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2026 · June - July</div>
+        <h3>Full-Stack Development Intern</h3>
+        <div class="org">Security &amp; Data Projects</div>
+        <p>Building full-stack applications with FastAPI backends and React frontends, focused on security tooling and data-integrity systems, deployed via Vercel and Render.</p>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-date">Ongoing</div>
+        <h3>Independent Projects &amp; SIH - Hackathons</h3>
+        <div class="org">Self-Directed</div>
+        <p>Designed and shipped multiple personal and bootcamp projects, including sustainability-focused pitch decks and AI-integrated microgrid concepts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CERTIFICATIONS & TRAINING
+     ========================================================= -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow"> · Credentials</span>
+        <h2>Certifications &amp; training</h2>
+      </div>
+      <span class="section-num" aria-hidden="true">05</span>
+      <span class="section-tag">Learning, verified</span>
+    </div>
+
+    <!-- EDIT: if you have certificate links/issuers/dates (e.g. Coursera, NPTEL, Udemy), add them here for extra credibility -->
+    <div class="cert-grid stagger">
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>Tamil Nadu Startup Hackathon</h3>
+        <p>Competed in a state-level startup hackathon, building and pitching a working prototype under time constraints.</p>
+      </div>
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>Technical Workshops</h3>
+        <p>Hands-on training spanning both hardware and software tracks, from prototyping to deployment.</p>
+      </div>
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>AI Tools Management</h3>
+        <p>Applied training in using modern AI tools effectively as part of a development workflow.</p>
+      </div>
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>Project Presentation</h3>
+        <p>Structured practice in pitching technical projects clearly to both technical and non-technical audiences.</p>
+      </div>
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>Database &amp; Analysis</h3>
+        <p>Foundational training in structuring, querying, and analyzing data for real-world applications.</p>
+      </div>
+      <div class="cert-card reveal tilt">
+        <div class="cert-icon">✓</div>
+        <h3>Communication</h3>
+        <p>Professional communication training supporting clear collaboration in team-based project work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <span class="eyebrow" style="justify-content:center;">06 · Contact</span>
+      <h2>Let's build something together</h2>
+      <p>Open to internships, freelance work, and collaborative opportunities. Reach out — I usually reply within a day.</p>
+
+      <div class="contact-links">
+        <!-- EDIT: replace all placeholders below with your real details -->
+        <a class="contact-link" href="mailto:gowrishankarm448@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+          gowrishankarm448@gmail.com
+        </a>
+        <a class="contact-link" href="tel:+918807267945">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 88072-67945
+        </a>
+        <a class="contact-link" href="https://github.com/Gowrishankar-Design" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.84 3.14 8.94 7.5 10.39.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.42 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.03 1.13a10.4 10.4 0 0 1 5.52 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.21-2.57 5.14-5.02 5.41.39.34.74 1.02.74 2.06 0 1.49-.01 2.68-.01 3.05 0 .29.2.64.76.53 4.36-1.46 7.49-5.56 7.49-10.39C23.02 5.24 18.27.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/gowri-shankar-m-34b992324/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+          LinkedIn
+        </a>
+        <a class="contact-link" href="assets/resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Resume
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer>
+  <div class="wrap footer-inner">
+    <!-- EDIT: your name -->
+    <span>© <span id="year"></span> Gowrishankar M. Built with care.</span>
+    <a href="#home" class="back-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
